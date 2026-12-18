@@ -2,14 +2,14 @@
 #include "user/user.h"
 
 int main(void){
-  struct sysinfo info;
-  if(sysinfo(&info) < 0){
-    printf("sysinfo failed\n");
-    exit(1);
-  }
-  printf("free memory: %lu bytes\n", info.freemem);
-  printf("processes: %lu\n", info.nproc);
-  printf("open files: %lu\n", info.nopenfile);
+    struct sysinfo info;
+    if(sysinfo(&info) < 0){
+        printf("sysinfo failed\n");
+        exit(1);
+    }
+    printf("free memory: %lu bytes\n", info.freemem);
+    printf("processes: %lu\n", info.nproc);
+    printf("open files: %lu\n", info.nopenfile);
 
-  exit(0);
+    exit(0);
 }
