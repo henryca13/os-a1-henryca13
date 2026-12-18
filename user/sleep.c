@@ -3,8 +3,7 @@
 #include "user/user.h"
   
   
-int main(int argc, char *argv[])
-{
+int main(int argc, char *argv[]){
   int x  = atoi(argv[1]);
   int err = 0;
 
@@ -44,14 +43,12 @@ int main(int argc, char *argv[])
     i++;
   }
   
-  // fprintf(1, "TESTING IF SLEEP PROGRAM RUNS\n");
   if (err == 1){
     fprintf(2, "usage: sleep <ticks>\n");
     exit(1);
   }
   else {
     pause(x);
-    // fprintf(1, "SUCCESSFULLY SLEPT \n");
     exit(0);
   }
 }

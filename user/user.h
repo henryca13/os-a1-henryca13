@@ -1,3 +1,5 @@
+#include "kernel/sysinfo.h"
+#include "kernel/uproc.h"
 #define SBRK_ERROR ((char *)-1)
 
 struct stat;
@@ -25,6 +27,9 @@ char *sys_sbrk(int, int);
 int pause(int);
 int uptime(void);
 int sync(void);
+int trace(int);
+int sysinfo(struct sysinfo *);
+int getprocs(struct uproc *, int);
 
 // ulib.c
 int stat(const char *, struct stat *);
